@@ -29,7 +29,7 @@ Page Contents로 구성해 준다.
 Request GET 방식에서, parameter 값으로 id가 넘어오면,   
 Controller에서 ProgramViewService의 getBy() 함수를 호출해   
 id에 해당하는 Program의 세부 사항을 얻는다.  
-이때, 그 세부 항목들의 Data를 ProgramViewDetailDto 객체로 넘고,  
+이때, 그 세부 항목들의 Data를 ProgramViewDetailDto 객체로 넘겨 받고,  
 넘어온 ProgramViewDetailDto의 내용이 ResponseEntity에 반영되어   
 최종 Response 되게 된다.   
 그러나, id 가 존재하지 않으면 notFound Error를 Response 하게 된다.  
