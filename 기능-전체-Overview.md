@@ -43,7 +43,7 @@ id에 해당하는 Program의 세부 사항을 얻는다.
 JpaRepository를 상속받아 findById라는 내장 함수를 호출하면  
 DB 와 동기화된 Repository를 조회해 해당 Program을 반환한다.
 
-## 3. 저장 기능 [Request POST Method]
+## 3. 저장 기능 [POST Method]
 * **Controller**   
 Request Post 방식으로, Json 데이터가 넘어오게 되면,  
 ProgramSaveDto에 Json mapping field값들의 유효성을 Check를 하고,   
