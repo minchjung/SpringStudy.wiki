@@ -9,15 +9,16 @@
 >* easy to go over 
 >* BUT, Too much work for many beans 
 >* 적은 task 와 공통 처리 가능시 활용도 높음
+### 자동 Tip
+>* 사용 : Business Logic  
+>* package 하위로 자동 등록 vs 수동 등록 <- 고민 필요       
+>* Spring DataSource는 의도한 대로 자동 권장 
 ### 수동 Tip 
 >* 사용 : Technical support 
 >* 설정 정보에 수동으로 빈 등록시
 >* 유지 보수에 굉장한 도움
 
-### 자동 Tip
->* 사용 : Business Logic  
->* package 하위로 자동 등록 vs 수동 등록 <- 고민 필요       
->* Spring DataSource는 의도한 대로 자동 권장   
+  
 ## 빈 생명주기 콜백 
 ### 생성 vs 초기화 
 >* `생성`: 필수 정보를 받아 메모리 할당 
